@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { useShallow } from 'zustand/react/shallow';
 
 import { AppButton } from '@/components/atoms/AppButton';
 import { AppText } from '@/components/atoms/AppText';
 import { FieldGroup } from '@/components/molecules/FieldGroup';
+import { AuthIntro } from '@/components/organisms/AuthIntro';
 import { AppLayout } from '@/components/templates/AppLayout';
 import { useAuthStore } from '@/store/useAuthStore';
 import type { AuthStackParamList } from '@/navigation/types';
@@ -25,8 +27,9 @@ const passwordLengthMessage =
   'Le mot de passe doit contenir au moins 8 caractères.';
 
 export function RegisterScreen({ navigation }: RegisterScreenProps) {
-  const register = useAuthStore((state) => state.register);
-  const status = useAuthStore((state) => state.status);
+  const { register, status } = useAuthStore(
+    useShallow((state) => ({ register: state.register, status: state.status })),
+  );
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -74,7 +77,8 @@ export function RegisterScreen({ navigation }: RegisterScreenProps) {
   };
 
   return (
-    <AppLayout title="Créer un compte" subtitle="Bienvenue dans CookNote">
+    <AppLayout title="Créer un compte" showHeader={false}>
+      <AuthIntro title="Créer un compte" subtitle="Un espace personnel pour tes recettes préférées." />
       <View style={{ gap: 16 }}>
         <FieldGroup
           label="Nom"

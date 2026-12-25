@@ -7,6 +7,10 @@ export interface ThemeColors {
   mutedText: string;
   primary: string;
   border: string;
+  soft: string;
+  accent: string;
+  onPrimary: string;
+  danger: string;
 }
 
 export interface AppTheme {

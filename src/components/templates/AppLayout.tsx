@@ -1,5 +1,6 @@
 import type { PropsWithChildren, ReactNode } from 'react';
 import {
+  Animated,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
@@ -11,6 +12,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppHeader, type AppHeaderAction } from '@/components/organisms/AppHeader';
 import { useTheme } from '@/hooks/useTheme';
+import { useScreenFade } from '@/hooks/useScreenFade';
 
 export interface AppLayoutProps extends PropsWithChildren {
   title: string;
@@ -18,6 +20,7 @@ export interface AppLayoutProps extends PropsWithChildren {
   headerAction?: AppHeaderAction;
   footer?: ReactNode;
   showHeader?: boolean;
+  scroll?: boolean;
 }
 
 export function AppLayout({
@@ -26,17 +29,19 @@ export function AppLayout({
   headerAction,
   footer,
   showHeader = true,
+  scroll = true,
   children,
 }: AppLayoutProps) {
   const { mode, theme } = useTheme();
+  const opacity = useScreenFade();
   return (
     <SafeAreaView
       edges={['top', 'right', 'bottom', 'left']}
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}>
       <StatusBar
         barStyle={mode === 'dark' ? 'light-content' : 'dark-content'}
-        backgroundColor={theme.colors.background}
       />
+      <Animated.View style={[styles.flex, { opacity }]}>
       <KeyboardAvoidingView
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
         style={styles.flex}>
@@ -44,15 +49,23 @@ export function AppLayout({
           {showHeader ? (
             <AppHeader title={title} subtitle={subtitle} action={headerAction} />
           ) : null}
-          <ScrollView
-            keyboardDismissMode={Platform.OS === 'ios' ? 'interactive' : 'on-drag'}
-            keyboardShouldPersistTaps="handled"
-            contentContainerStyle={styles.content}>
-            {children}
-            {footer}
-          </ScrollView>
+          {scroll ? (
+            <ScrollView
+              keyboardDismissMode={Platform.OS === 'ios' ? 'interactive' : 'on-drag'}
+              keyboardShouldPersistTaps="handled"
+              contentContainerStyle={styles.content}>
+              {children}
+              {footer}
+            </ScrollView>
+          ) : (
+            <View style={[styles.flex, styles.content]}>
+              {children}
+              {footer}
+            </View>
+          )}
         </View>
       </KeyboardAvoidingView>
+      </Animated.View>
     </SafeAreaView>
   );
 }
@@ -67,6 +80,9 @@ const styles = StyleSheet.create({
   content: {
     flexGrow: 1,
     gap: 16,
+    alignSelf: 'center',
+    width: '100%',
+    maxWidth: 760,
     paddingBottom: 24,
     paddingHorizontal: 20,
     paddingTop: 16,
