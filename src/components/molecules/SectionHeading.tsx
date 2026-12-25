@@ -1,5 +1,4 @@
 import { StyleSheet, View } from 'react-native';
-
 import { AppText } from '@/components/atoms/AppText';
 
 export interface SectionHeadingProps {
@@ -10,14 +9,10 @@ export interface SectionHeadingProps {
 export function SectionHeading({ title, detail }: SectionHeadingProps) {
   return (
     <View style={styles.container}>
-      <AppText variant="title">{title}</AppText>
+      <AppText variant="heading">{title}</AppText>
       {detail ? <AppText variant="caption">{detail}</AppText> : null}
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    gap: 4,
-  },
-});
+const styles = StyleSheet.create({ container: { gap: 2 } });

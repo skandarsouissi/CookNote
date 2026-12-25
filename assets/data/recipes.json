@@ -1,0 +1,816 @@
+[
+  {
+    "id": "porridge-pommes",
+    "title": "Porridge aux pommes",
+    "description": "Porridge aux pommes, une recette simple à préparer à la maison.",
+    "category": "breakfast",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "porridge-pommes-1",
+        "name": "Flocons d’avoine",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "id": "porridge-pommes-2",
+        "name": "Lait",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "id": "porridge-pommes-3",
+        "name": "Pomme",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "porridge-pommes-4",
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "instructions": [
+      "Chauffer le lait avec les flocons pendant 8 minutes.",
+      "Ajouter la pomme coupée et la cannelle, puis cuire 2 minutes."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "pancakes-banane",
+    "title": "Pancakes à la banane",
+    "description": "Pancakes à la banane, une recette simple à préparer à la maison.",
+    "category": "breakfast",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "pancakes-banane-1",
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "pancakes-banane-2",
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "pancakes-banane-3",
+        "name": "Farine",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "id": "pancakes-banane-4",
+        "name": "Lait",
+        "quantity": 80,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Écraser la banane et mélanger avec l’œuf, la farine et le lait.",
+      "Cuire de petites portions dans une poêle chaude, 2 minutes par face."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "tartines-avocat",
+    "title": "Tartines à l’avocat",
+    "description": "Tartines à l’avocat, une recette simple à préparer à la maison.",
+    "category": "breakfast",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "tartines-avocat-1",
+        "name": "Pain complet",
+        "quantity": 2,
+        "unit": "tranches"
+      },
+      {
+        "id": "tartines-avocat-2",
+        "name": "Avocat",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "tartines-avocat-3",
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "tartines-avocat-4",
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "instructions": [
+      "Faire griller le pain.",
+      "Écraser l’avocat avec le citron et le sel, puis étaler sur le pain."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 5,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "omelette-champignons",
+    "title": "Omelette aux champignons",
+    "description": "Omelette aux champignons, une recette simple à préparer à la maison.",
+    "category": "breakfast",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "omelette-champignons-1",
+        "name": "Œufs",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "id": "omelette-champignons-2",
+        "name": "Champignons",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "id": "omelette-champignons-3",
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "omelette-champignons-4",
+        "name": "Persil",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "instructions": [
+      "Faire revenir les champignons émincés dans l’huile.",
+      "Ajouter les œufs battus et cuire doucement jusqu’à prise."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "salade-pois-chiches",
+    "title": "Salade de pois chiches",
+    "description": "Salade de pois chiches, une recette simple à préparer à la maison.",
+    "category": "lunch",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "salade-pois-chiches-1",
+        "name": "Pois chiches cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "salade-pois-chiches-2",
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "salade-pois-chiches-3",
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "salade-pois-chiches-4",
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "instructions": [
+      "Rincer les pois chiches et couper les légumes.",
+      "Mélanger le tout avec l’huile."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "veloute-carottes",
+    "title": "Velouté de carottes",
+    "description": "Velouté de carottes, une recette simple à préparer à la maison.",
+    "category": "lunch",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "veloute-carottes-1",
+        "name": "Carottes",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "id": "veloute-carottes-2",
+        "name": "Bouillon de légumes",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "id": "veloute-carottes-3",
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "veloute-carottes-4",
+        "name": "Crème",
+        "quantity": 50,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "Cuire les carottes et l’oignon dans le bouillon.",
+      "Mixer avec la crème jusqu’à obtenir un velouté."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "sandwich-poulet",
+    "title": "Sandwich au poulet",
+    "description": "Sandwich au poulet, une recette simple à préparer à la maison.",
+    "category": "lunch",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "sandwich-poulet-1",
+        "name": "Pain complet",
+        "quantity": 2,
+        "unit": "tranches"
+      },
+      {
+        "id": "sandwich-poulet-2",
+        "name": "Poulet cuit",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "sandwich-poulet-3",
+        "name": "Salade",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "id": "sandwich-poulet-4",
+        "name": "Yaourt nature",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Mélanger le poulet émincé avec le yaourt.",
+      "Garnir le pain de salade et de poulet."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "taboule",
+    "title": "Taboulé aux herbes",
+    "description": "Taboulé aux herbes, une recette simple à préparer à la maison.",
+    "category": "lunch",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "taboule-1",
+        "name": "Semoule",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "id": "taboule-2",
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "taboule-3",
+        "name": "Persil",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "id": "taboule-4",
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "instructions": [
+      "Hydrater la semoule selon les indications du paquet.",
+      "Ajouter les tomates, le persil et le jus de citron."
+    ],
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 5,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "pates-tomate",
+    "title": "Pâtes à la tomate",
+    "description": "Pâtes à la tomate, une recette simple à préparer à la maison.",
+    "category": "dinner",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "pates-tomate-1",
+        "name": "Pâtes",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "id": "pates-tomate-2",
+        "name": "Tomates concassées",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "id": "pates-tomate-3",
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "id": "pates-tomate-4",
+        "name": "Basilic",
+        "quantity": 5,
+        "unit": "feuilles"
+      }
+    ],
+    "instructions": [
+      "Cuire les pâtes dans l’eau bouillante.",
+      "Faire mijoter la tomate et l’ail, puis mélanger avec les pâtes et le basilic."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "curry-lentilles",
+    "title": "Curry de lentilles",
+    "description": "Curry de lentilles, une recette gourmande à préparer à la maison.",
+    "category": "dinner",
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "id": "curry-lentilles-1",
+        "name": "Lentilles corail",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "id": "curry-lentilles-2",
+        "name": "Lait de coco",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "id": "curry-lentilles-3",
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "curry-lentilles-4",
+        "name": "Curry",
+        "quantity": 2,
+        "unit": "c. à café"
+      }
+    ],
+    "instructions": [
+      "Faire revenir l’oignon avec le curry.",
+      "Ajouter les lentilles, le lait de coco et 200 ml d’eau, puis mijoter jusqu’à tendreté."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "saumon-citron",
+    "title": "Saumon au citron",
+    "description": "Saumon au citron, une recette gourmande à préparer à la maison.",
+    "category": "dinner",
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "id": "saumon-citron-1",
+        "name": "Filets de saumon",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "saumon-citron-2",
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "saumon-citron-3",
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "saumon-citron-4",
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "instructions": [
+      "Couper la courgette et la placer avec le saumon dans un plat.",
+      "Ajouter citron et huile, puis cuire au four à 190 °C jusqu’à cuisson du poisson."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "pizza-vegetale",
+    "title": "Pizza aux légumes",
+    "description": "Pizza aux légumes, une recette gourmande à préparer à la maison.",
+    "category": "dinner",
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "id": "pizza-vegetale-1",
+        "name": "Pâte à pizza",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "pizza-vegetale-2",
+        "name": "Sauce tomate",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "id": "pizza-vegetale-3",
+        "name": "Mozzarella",
+        "quantity": 125,
+        "unit": "g"
+      },
+      {
+        "id": "pizza-vegetale-4",
+        "name": "Poivron",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "instructions": [
+      "Étaler la pâte et ajouter la sauce, le poivron et la mozzarella.",
+      "Cuire au four préchauffé à 220 °C jusqu’à ce que la pâte soit dorée."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mousse-chocolat",
+    "title": "Mousse au chocolat",
+    "description": "Mousse au chocolat, une recette gourmande à préparer à la maison.",
+    "category": "dessert",
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "id": "mousse-chocolat-1",
+        "name": "Chocolat noir",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "mousse-chocolat-2",
+        "name": "Œufs pasteurisés",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "id": "mousse-chocolat-3",
+        "name": "Sucre",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Faire fondre le chocolat et laisser tiédir.",
+      "Incorporer les jaunes puis les blancs montés avec le sucre. Réfrigérer 4 heures."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 5,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "salade-fruits",
+    "title": "Salade de fruits",
+    "description": "Salade de fruits, une recette simple à préparer à la maison.",
+    "category": "dessert",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "salade-fruits-1",
+        "name": "Fraise",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "salade-fruits-2",
+        "name": "Kiwi",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "salade-fruits-3",
+        "name": "Orange",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "salade-fruits-4",
+        "name": "Menthe",
+        "quantity": 5,
+        "unit": "feuilles"
+      }
+    ],
+    "instructions": [
+      "Laver, éplucher et couper les fruits.",
+      "Mélanger avec le jus de l’orange et la menthe."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "muffins-myrtilles",
+    "title": "Muffins aux myrtilles",
+    "description": "Muffins aux myrtilles, une recette gourmande à préparer à la maison.",
+    "category": "dessert",
+    "difficulty": "medium",
+    "ingredients": [
+      {
+        "id": "muffins-myrtilles-1",
+        "name": "Farine",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "id": "muffins-myrtilles-2",
+        "name": "Myrtilles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "muffins-myrtilles-3",
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "muffins-myrtilles-4",
+        "name": "Lait",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "id": "muffins-myrtilles-5",
+        "name": "Sucre",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "id": "muffins-myrtilles-6",
+        "name": "Levure chimique",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "instructions": [
+      "Mélanger les ingrédients secs puis ajouter l’œuf et le lait.",
+      "Ajouter les myrtilles et cuire dans des moules à 180 °C."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 22,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "pommes-roties",
+    "title": "Pommes rôties",
+    "description": "Pommes rôties, une recette simple à préparer à la maison.",
+    "category": "dessert",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "pommes-roties-1",
+        "name": "Pommes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "pommes-roties-2",
+        "name": "Beurre",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "id": "pommes-roties-3",
+        "name": "Sucre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "id": "pommes-roties-4",
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "instructions": [
+      "Évider les pommes et ajouter beurre, sucre et cannelle.",
+      "Cuire au four à 180 °C pendant 30 minutes."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "houmous",
+    "title": "Houmous maison",
+    "description": "Houmous maison, une recette simple à préparer à la maison.",
+    "category": "snack",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "houmous-1",
+        "name": "Pois chiches cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "houmous-2",
+        "name": "Tahini",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "houmous-3",
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "houmous-4",
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      }
+    ],
+    "instructions": [
+      "Mixer les pois chiches avec le tahini, le citron et l’ail.",
+      "Ajouter un peu d’eau pour ajuster la texture."
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "billes-avoine",
+    "title": "Bouchées avoine et cacao",
+    "description": "Bouchées avoine et cacao, une recette simple à préparer à la maison.",
+    "category": "snack",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "billes-avoine-1",
+        "name": "Flocons d’avoine",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "id": "billes-avoine-2",
+        "name": "Cacao",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "id": "billes-avoine-3",
+        "name": "Purée d’amandes",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "id": "billes-avoine-4",
+        "name": "Miel",
+        "quantity": 30,
+        "unit": "g"
+      }
+    ],
+    "instructions": [
+      "Mélanger tous les ingrédients.",
+      "Former des boules et laisser au frais 30 minutes."
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "chips-pita",
+    "title": "Chips de pita",
+    "description": "Chips de pita, une recette simple à préparer à la maison.",
+    "category": "snack",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "chips-pita-1",
+        "name": "Pain pita",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "chips-pita-2",
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "chips-pita-3",
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "instructions": [
+      "Couper les pitas en triangles et les huiler.",
+      "Saupoudrer de paprika et cuire à 190 °C jusqu’à ce qu’ils soient croustillants."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 12,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "yaourt-fruits",
+    "title": "Yaourt aux fruits",
+    "description": "Yaourt aux fruits, une recette simple à préparer à la maison.",
+    "category": "snack",
+    "difficulty": "easy",
+    "ingredients": [
+      {
+        "id": "yaourt-fruits-1",
+        "name": "Yaourt nature",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "yaourt-fruits-2",
+        "name": "Fruits rouges",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "id": "yaourt-fruits-3",
+        "name": "Miel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "instructions": [
+      "Verser le yaourt dans un bol.",
+      "Ajouter les fruits rouges et le miel."
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "createdBy": "catalog",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

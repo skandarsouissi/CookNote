@@ -3,23 +3,31 @@ import type { AppTheme } from './types';
 export const lightTheme: AppTheme = {
   mode: 'light',
   colors: {
-    background: '#FFF9F2',
-    surface: '#FFFFFF',
-    text: '#29251F',
-    mutedText: '#6F685F',
-    primary: '#B84B27',
-    border: '#E8DED2',
+    background: '#F7F5EF',
+    surface: '#FFFEFA',
+    text: '#23362B',
+    mutedText: '#59685B',
+    primary: '#365C43',
+    border: '#E0E3D7',
+    soft: '#E6EDDF',
+    accent: '#A44930',
+    onPrimary: '#FFFFFF',
+    danger: '#A3322A',
   },
 };
 
 export const darkTheme: AppTheme = {
   mode: 'dark',
   colors: {
-    background: '#191714',
-    surface: '#26221E',
-    text: '#F8F1E8',
-    mutedText: '#B9AEA1',
-    primary: '#F18A5D',
-    border: '#403931',
+    background: '#151D17',
+    surface: '#202B23',
+    text: '#F4F2E8',
+    mutedText: '#B5C4B4',
+    primary: '#B5D6A7',
+    border: '#36473A',
+    soft: '#2B3C2E',
+    accent: '#F0A187',
+    onPrimary: '#18291C',
+    danger: '#FFB4A9',
   },
 };

@@ -1,5 +1,5 @@
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Text } from 'react-native';
+import { AppIcon, type AppIconName } from '@/components/atoms/AppIcon';
 
 import {
   DiscoverStackNavigator,
@@ -19,11 +19,11 @@ const tabLabels: Record<keyof AppTabParamList, string> = {
   Journal: 'Carnet',
 };
 
-const tabSymbols: Record<keyof AppTabParamList, string> = {
-  Discover: '⌕',
-  MyRecipes: '♡',
-  Shopping: '☷',
-  Journal: '✎',
+const tabSymbols: Record<keyof AppTabParamList, AppIconName> = {
+  Discover: 'discover',
+  MyRecipes: 'recipes',
+  Shopping: 'shopping',
+  Journal: 'journal',
 };
 
 export function AppTabs() {
@@ -38,10 +38,12 @@ export function AppTabs() {
         tabBarStyle: {
           backgroundColor: theme.colors.surface,
           borderTopColor: theme.colors.border,
+          paddingTop: 6,
         },
+        tabBarLabelStyle: { fontSize: 11, fontWeight: '600' },
         tabBarLabel: tabLabels[route.name],
         tabBarIcon: ({ color, size }) => (
-          <Text style={{ color, fontSize: size }}>{tabSymbols[route.name]}</Text>
+          <AppIcon name={tabSymbols[route.name]} color={color} size={size} />
         ),
       })}>
       <Tabs.Screen name="Discover" component={DiscoverStackNavigator} />
